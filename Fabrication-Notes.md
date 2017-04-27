@@ -1,0 +1,2 @@
+<img src="https://github.com/akvo/caddisfly-hardware-colorimetry/blob/master/Documentation/images%20for%20wiki/Fabrication%20Notes.png" width="700">
+<img src="https://github.com/akvo/caddisfly-hardware-colorimetry/blob/master/Documentation/images%20for%20wiki/Fabrication%20Notes2.png" width="700">
