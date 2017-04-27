@@ -1,5 +1,3 @@
-![](https://github.com/akvo/caddisfly-hardware-colorimetry/blob/master/Documentation/logowhite.png)
-
 
 
 Welcome to the Caddisfly wiki!
